@@ -1,0 +1,40 @@
+test,figure,condition
+1,4,Ul=2.1 Ug=12.6 r=175um
+2,4,Ul=3.1 Ug=12.6 r=175um
+3,4,Ul=4.2 Ug=12.6 r=175um
+4,4,Ul=5.2 Ug=12.6 r=175um
+5,4,Ul=6.3 Ug=12.6 r=175um
+6,5,Ul=2.1 Ug=2.1 r=175um
+7,5,Ul=2.1 Ug=6.3 r=175um
+8,5,Ul=2.1 Ug=21 r=175um
+9,5,Ul=2.1 Ug=31 r=175um
+10,8,T=25 C Ul=4.2 Ug=12.6 r=45
+11,8,T=45 C Ul=4.2 Ug=12.6 r=45
+12,8,T=65 C Ul=4.2 Ug=12.6 r=45
+13,8,T=85 C Ul=4.2 Ug=12.6 r=45
+14,10,Ul=2.1 Ug=12.6 r=175um T=85 C
+15,10,Ul=3.1 Ug=12.6 r=175um T=85 C
+16,10,Ul=4.2 Ug=12.6 r=175um T=85 C
+17,10,Ul=5.2 Ug=12.6 r=175um T=85 C
+18,10,Ul=6.3 Ug=12.6 r=175um T=85 C
+19,11,Ul=4.2 Ug=2.1 r=175um T=85 C
+20,11,Ul=4.2 Ug=6.3 r=175um T=85 C
+21,11,Ul=4.2 Ug=21 r=175um T=85 C
+22,11,Ul=4.2 Ug=31 r=175um T=85 C
+23,14,Ul=4.2 Ug=12.6 P=0.1MPa Al2O3
+24,14,Ul=4.2 Ug=12.6 P=0.3MPa Al2O3
+25,14,Ul=4.2 Ug=12.6 P=0.5MPa Al2O3
+26,14,Ul=4.2 Ug=12.6 P=0.8MPa Al2O3
+27,14,Ul=4.2 Ug=12.6 P=1.0MPa Al2O3
+28,16,Ul=4.2 Ug=12.6 r=75
+29,16,Ul=4.2 Ug=12.6 r=125
+30,18,Ul=4.2 Ug=12.6 H=3cm Al2O3
+31,18,Ul=4.2 Ug=12.6 H=5cm Al2O3
+32,18,Ul=4.2 Ug=12.6 H=8cm Al2O3
+33,18,Ul=4.2 Ug=12.6 H=10cm Al2O3
+34,19,Ul=4.2 Ug=6.3 D=3mm
+35,19,Ul=4.2 Ug=6.3 D=6mm
+36,19,Ul=4.2 Ug=6.3 D=10mm
+37,Sheet11,10mpa s
+38,Sheet11,20mpa s
+39,Sheet11,30map s

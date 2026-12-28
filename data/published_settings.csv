@@ -1,0 +1,20 @@
+study,task,group,discount,step_days,remark
+Li and Lee (2026),stirred reactor with a side reaction,reactors,0.98,0.000208333333333333,steps of 18 seconds
+Durkin et al. (2026a),grade changes in a polymerization reactor,reactors,0.9,0.0208333333333333,steps of 30 minutes
+Durkin et al. (2026b),start-up of a polymerization reactor,reactors,0.9,0.0208333333333333,steps of 30 minutes
+Mayfrank et al. (2024),stirred reactor with varying prices of electricity,reactors,0.95,0.0416666666666667,hourly steps
+Bloor et al. (2026c),air separation unit with varying prices of electricity,plants,0.99,0.0416666666666667,hourly steps
+Li et al. (2026),planning of a refinery,plants,0.9,1,daily steps
+Mowbray et al. (2022),batch growth of microalgae,reactors,0.99,1,one decision in 24 hours
+Mayfrank et al. (2026),air separation unit with varying prices of electricity,plants,0.98,0.0104166666666667,steps of 15 minutes
+Obiri et al. (2023),switching of columns that capture an antibody,plants,0.99,0.0416666666666667,hourly steps
+Golabi et al. (2024),reverse osmosis plant with a tank,plants,0.9,0.0104166666666667,steps of 15 minutes
+Filipe et al. (2019),wastewater pumping station,plants,0.99,0.00138888888888889,steps of two minutes
+Si et al. (2026),column that regenerates methanol,plants,0.983,0.000694444444444444,steps of one minute
+Du et al. (2026),aeration of a wastewater plant,reactors,0.95,0.00347222222222222,steps of five minutes
+Hu et al. (2025),energy and hydrogen for a polysilicon plant,plants,0.99,0.0416666666666667,hourly steps
+Alabi et al. (2023),energy system with carbon capture,plants,0.96,0.0416666666666667,hourly steps
+Treloar et al. (2020),two strains in a chemostat,reactors,0.9,0.00347222222222222,steps of five minutes
+Yao et al. (2025),two reactors and a separator,reactors,0.95,0.000208333333333333,steps of 18 seconds
+Bo et al. (2023),stirred reactor with a safe set,reactors,0.99,6.94444444444444e-05,steps of six seconds
+Gil et al. (2026),acidity in a reactor with microalgae,reactors,0.9,0.000115740740740741,steps of ten seconds

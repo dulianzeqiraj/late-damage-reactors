@@ -1,0 +1,134 @@
+test,vessel,liquid,flow_ml_min,repeat
+1,plate,ethylene glycol,1,1
+2,plate,ethylene glycol,1,2
+3,plate,ethylene glycol,1,3
+4,plate,ethylene glycol,2,1
+5,plate,ethylene glycol,2,2
+6,plate,ethylene glycol,2,3
+7,plate,ethylene glycol,2,4
+8,plate,ethylene glycol,2,5
+9,plate,ethylene glycol,2,6
+10,plate,ethylene glycol,4,1
+11,plate,ethylene glycol,4,2
+12,plate,ethylene glycol,4,3
+13,plate,ethylene glycol,4,4
+14,plate,ethylene glycol,4,5
+15,plate,ethylene glycol,4,6
+16,plate,ethylene glycol,5,1
+17,plate,ethylene glycol,5,2
+18,plate,ethylene glycol,5,3
+19,plate,ethylene glycol,5,4
+20,plate,ethylene glycol,5,5
+21,plate,ethylene glycol,5,6
+22,plate,ethylene glycol,6,1
+23,plate,ethylene glycol,6,2
+24,plate,ethylene glycol,6,3
+25,plate,ethylene glycol,6,4
+26,plate,ethylene glycol,6,5
+27,plate,ethylene glycol,6,6
+28,plate,ethylene glycol,7,1
+29,plate,ethylene glycol,7,2
+30,plate,ethylene glycol,7,3
+31,plate,ethylene glycol,7,4
+32,plate,ethylene glycol,7,5
+33,plate,ethylene glycol,7,6
+34,plate,ethylene glycol,8,1
+35,plate,ethylene glycol,8,2
+36,plate,ethylene glycol,8,3
+37,plate,methanol,1,1
+38,plate,methanol,1,2
+39,plate,methanol,1,3
+40,plate,methanol,1,4
+41,plate,methanol,2,1
+42,plate,methanol,2,2
+43,plate,methanol,2,3
+44,plate,methanol,4,1
+45,plate,methanol,4,2
+46,plate,methanol,4,3
+47,plate,methanol,5,1
+48,plate,methanol,5,2
+49,plate,methanol,5,3
+50,plate,methanol,6,1
+51,plate,methanol,6,2
+52,plate,methanol,6,3
+53,plate,methanol,7,1
+54,plate,methanol,7,2
+55,plate,methanol,7,3
+56,plate,methanol,8,1
+57,plate,methanol,8,2
+58,plate,methanol,8,3
+59,plate,octanol,1,1
+60,plate,octanol,1,2
+61,plate,octanol,1,3
+62,plate,octanol,1,4
+63,plate,octanol,1,5
+64,plate,octanol,1,6
+65,plate,octanol,2,1
+66,plate,octanol,2,2
+67,plate,octanol,2,3
+68,plate,octanol,2,4
+69,plate,octanol,2,5
+70,plate,octanol,4,1
+71,plate,octanol,4,2
+72,plate,octanol,4,3
+73,plate,octanol,4,4
+74,plate,octanol,4,5
+75,plate,octanol,6,1
+76,plate,octanol,6,2
+77,plate,octanol,6,3
+78,plate,octanol,6,4
+79,plate,octanol,6,5
+80,plate,octanol,8,1
+81,plate,octanol,8,2
+82,plate,octanol,8,3
+83,plate,octanol,8,4
+84,plate,octanol,8,5
+85,plate,2-propanol,1,1.1
+86,plate,2-propanol,1,1
+87,plate,2-propanol,1,2
+88,plate,2-propanol,1,3
+89,plate,2-propanol,1,4
+90,plate,2-propanol,2,1
+91,plate,2-propanol,2,2
+92,plate,2-propanol,2,3
+93,plate,2-propanol,2,4
+94,plate,2-propanol,4,1
+95,plate,2-propanol,4,2
+96,plate,2-propanol,4,3
+97,plate,2-propanol,5,1
+98,plate,2-propanol,5,2
+99,plate,2-propanol,5,3
+100,plate,2-propanol,6,1
+101,plate,2-propanol,6,2
+102,plate,2-propanol,6,3
+103,plate,2-propanol,7,1
+104,plate,2-propanol,7,2
+105,plate,2-propanol,7,3
+106,plate,2-propanol,8,1
+107,plate,2-propanol,8,2
+108,plate,2-propanol,8,3
+109,plate,2-propanol,8,4
+110,plate,2-propanol,8,5
+111,plate,2-propanol,8,6
+112,plate,2-propanol,8,7
+113,plate,2-propanol,8,8
+114,tanks 100 rpm,unknown,18,1
+115,tanks 1200 rpm,unknown,18,1
+116,tube,2-propanol,1,1
+117,tube,2-propanol,1,2
+118,tube,2-propanol,1,3
+119,tube,2-propanol,2,1
+120,tube,2-propanol,2,2
+121,tube,2-propanol,2,3
+122,tube,2-propanol,3,1
+123,tube,2-propanol,3,2
+124,tube,2-propanol,3,3
+125,tube,2-propanol,4,1
+126,tube,2-propanol,4,2
+127,tube,2-propanol,4,3
+128,tube,2-propanol,6,1
+129,tube,2-propanol,6,2
+130,tube,2-propanol,6,3
+131,tube,2-propanol,8,1
+132,tube,2-propanol,8,2
+133,tube,2-propanol,8,3
